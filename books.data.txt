@@ -1,0 +1,3 @@
+101,Prateek,Atomic Habits,320
+102,Rahul,Rich Dad Poor Dad,250
+103,Amit,The Alchemist,180
